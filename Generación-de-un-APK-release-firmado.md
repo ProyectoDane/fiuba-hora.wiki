@@ -29,3 +29,7 @@ Este script realiza:
 * el push de dichos cambios al branch del repositorio
 * la generación del tag para el release a partir de la version de la aplicación (en `build.gradle`, campo `versionName`)
 * el push del tag al repositorio para que Travis.ci genere el apk firmado y lo adjunte al nuevo release en el repositorio.
+
+### Dónde encuentro el APK release generado?
+El APK que genera y firma travis (usando la keystore que generamos antes) se sube al repositorio de manera automatica y se adjunta al release generado por el `script release_new_version.sh`.
+Entonces, los releases, y por lo tanto los APKs, pueden encontrarse en [https://github.com/ProyectoDane/fiuba-hora/releases](https://github.com/ProyectoDane/fiuba-hora/releases)

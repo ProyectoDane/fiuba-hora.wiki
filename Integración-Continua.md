@@ -5,6 +5,8 @@ Ademas, para que a un release se le adjunte el apk generado, debe primero builde
 
 ## Build Status 
 En todo momento puede observarse el build status de cualquier branch por medio de un badge que se puede encontrar al lado del titulo del readme. Si el estado del branch es saludable el badge estará de color verde y dirá "build passing".
+![](https://github.com/ProyectoDane/fiuba-hora/blob/documentacion/documentacion/otros/badge.png)
+
 
 ## Configuración
 La configuración de los pasos a ejecutar se encuentra en el archivo .travis.yml. 

@@ -11,10 +11,10 @@ Una vez generada la keystore
 
 En el archivo gradle.properties, llenar los campos
 
-```RELEASE_STORE_FILE=
-RELEASE_STORE_PASSWORD=
-RELEASE_KEY_ALIAS=
-RELEASE_KEY_PASSWORD=```
+`RELEASE_STORE_FILE=`
+`RELEASE_STORE_PASSWORD=`
+`RELEASE_KEY_ALIAS=`
+`RELEASE_KEY_PASSWORD=`
 
 con los valores que se usaron para generar la keystore.
 
